@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concept Guess Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="main" class="in">
+    <div class="game">
+      <h1>Guess The Concept</h1>
+
+      <div class="image-container">
+        <img id="conceptImg" alt="Concept Image">
+        <p id="loader">Loading...</p>
+      </div>
+
+      <div class="interaction-area">
+        <input type="text" id="guess" placeholder="Enter your guess">
+        <div class="btn-container">
+          <button id="submitBtn">Submit</button>
+          <button id="hintBtn">Hint</button>
+          <button id="nextBtn">Next</button>
+        </div>
+        <p id="msg"></p>
+        <p id="tries">Tries: 0 / 6</p>
+        <p id="score">Score: 0</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
